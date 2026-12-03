@@ -384,7 +384,7 @@ Drift_Detection/
 │   │   ├── core/               # Config · DB · Security
 │   │   ├── models/             # 9 SQLAlchemy ORM tables
 │   │   ├── api/                # 7 FastAPI routers
-│   │   ├── services/drift/  ⭐ # stage_monitors · attribution · alert
+│   │   ├── services/drift/   # stage_monitors · attribution · alert
 │   │   └── workers/            # Celery (3 queues + Beat)
 │   ├── alembic/                # Async DB migrations
 │   └── Dockerfile              # Multi-stage: api / worker / beat
